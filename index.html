@@ -1,364 +1,365 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Ashiyana Homes — 2D Naksha, 3D Elevation &amp; Construction | Supaul</title>
-<meta name="description" content="Er. Rupesh Kumar (B.Tech Civil) — 2D House Plan (Naksha), 3D Elevation, Construction, Interior Design & Plot Services in Supaul, Saharsa & Madhepura.">
-<meta name="theme-color" content="#144234">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --forest: #144234;
-    --forest-dark: #0B2820;
-    --amber: #D96B27;
-    --amber-soft: #FFF1E8;
-    --bg: #FAF8F4;
-    --card: #FFFFFF;
-    --ink: #16241F;
-    --muted: #556660;
-    --line: rgba(20, 66, 52, 0.11);
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
-    background: var(--bg); color: var(--ink);
-    line-height: 1.55; padding-bottom: 84px;
-    -webkit-font-smoothing: antialiased;
-  }
-  .hi { font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif; }
-  img { display: block; width: 100%; height: auto; }
-  a { color: inherit; text-decoration: none; }
-  h1, h2, h3 { font-family: "Outfit", "Noto Sans Devanagari", sans-serif; letter-spacing: -0.02em; }
-  .wrap { width: min(1100px, 92vw); margin: 0 auto; }
-
-  header {
-    position: sticky; top: 0; z-index: 60;
-    background: rgba(250, 248, 244, 0.94);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; }
-  .brand { display: flex; align-items: center; gap: 10px; }
-  .logo-dot {
-    width: 38px; height: 38px; border-radius: 50%;
-    background: var(--forest); color: #fff; border: 2px solid var(--amber);
-    display: flex; align-items: center; justify-content: center;
-    font-family: "Outfit", sans-serif; font-weight: 700; font-size: 14px;
-  }
-  .brand b { display: block; font-size: 15px; line-height: 1.1; color: var(--forest); }
-  .brand span { font-size: 10.5px; color: var(--amber); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-  .nav-btn {
-    padding: 9px 15px; border-radius: 999px;
-    background: var(--amber); color: #fff; font-size: 12.5px; font-weight: 700;
-  }
-
-  /* Hero */
-  .hero { background: var(--forest-dark); color: #fff; padding-bottom: 42px; }
-  .hero-img { position: relative; aspect-ratio: 4 / 3; max-height: 500px; overflow: hidden; }
-  .hero-img img { width: 100%; height: 100%; object-fit: cover; }
-  .hero-img::after {
-    content: ""; position: absolute; inset: 0;
-    background: linear-gradient(to bottom, rgba(11,40,32,0.12) 0%, rgba(11,40,32,0.35) 55%, var(--forest-dark) 100%);
-  }
-  .hero-copy { position: relative; margin-top: -66px; z-index: 2; }
-  .loc-pill {
-    display: inline-flex; align-items: center; gap: 6px;
-    padding: 6px 13px; border-radius: 999px;
-    background: rgba(217,107,39,0.28); border: 1px solid rgba(255,180,120,0.45);
-    font-size: 11.5px; font-weight: 600; margin-bottom: 12px;
-  }
-  .hero h1 { font-size: clamp(30px, 7.8vw, 52px); line-height: 1.1; font-weight: 700; }
-  .hero h1 span { color: #FFB17A; }
-  .hero-tag { margin-top: 10px; font-size: 14.5px; color: rgba(255,255,255,0.85); max-width: 46ch; }
-  .hero-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    padding: 13px 22px; border-radius: 999px; font-size: 14px; font-weight: 700;
-    border: none; cursor: pointer;
-  }
-  .btn-amber { background: var(--amber); color: #fff; }
-  .btn-wa { background: #16A34A; color: #fff; }
-  .btn-forest { background: var(--forest); color: #fff; width: 100%; }
-
-  /* Cities Bar */
-  .cities {
-    background: #fff; border: 1px solid var(--line); border-radius: 16px;
-    padding: 16px; margin-top: -18px; position: relative; z-index: 4;
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center;
-    box-shadow: 0 10px 26px rgba(20,66,52,0.07);
-  }
-  .cities b { display: block; color: var(--forest); font-size: 15px; }
-  .cities span { font-size: 11px; color: var(--muted); }
-
-  section { padding: 44px 0; }
-  .kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber); margin-bottom: 6px; }
-  h2 { font-size: clamp(25px, 6vw, 38px); color: var(--forest); line-height: 1.12; }
-  .sub { margin-top: 8px; font-size: 14.5px; color: var(--muted); }
-
-  /* Services Grid */
-  .svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
-  .svc {
-    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-    padding: 18px 14px; display: flex; flex-direction: column; gap: 6px;
-    position: relative; box-shadow: 0 6px 20px rgba(20,66,52,0.04);
-  }
-  .svc-icon { font-size: 24px; line-height: 1; }
-  .svc h3 { font-size: 16px; color: var(--forest); line-height: 1.25; }
-  .svc p { font-size: 12.5px; color: var(--muted); }
-  .badge-new {
-    position: absolute; top: 12px; right: 12px;
-    background: var(--amber); color: #fff;
-    font-size: 9.5px; font-weight: 800; padding: 3px 7px; border-radius: 99px;
-    letter-spacing: 0.06em;
-  }
-
-  /* Plans Highlight */
-  .plan-box {
-    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
-    overflow: hidden; display: grid; grid-template-columns: 1fr;
-    box-shadow: 0 10px 28px rgba(20,66,52,0.06);
-  }
-  .plan-box img { aspect-ratio: 16 / 10; object-fit: cover; }
-  .plan-copy { padding: 22px 20px; }
-  .pills { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
-  .pill {
-    background: var(--amber-soft); color: var(--forest);
-    border-radius: 10px; padding: 10px; font-size: 12.5px; font-weight: 700; text-align: center;
-  }
-
-  /* Engineer Profile */
-  .eng-card {
-    background: linear-gradient(135deg, var(--forest) 0%, #1C5A46 100%);
-    color: #fff; border-radius: 20px; padding: 26px 22px;
-  }
-  .eng-card h3 { font-size: 24px; color: #fff; }
-  .eng-card .deg { color: #FFB17A; font-size: 13.5px; font-weight: 600; margin-top: 2px; }
-  .eng-card .addr { margin-top: 14px; font-size: 14px; color: rgba(255,255,255,0.86); line-height: 1.6; }
-
-  /* Form */
-  .form-card {
-    background: #fff; border: 1px solid var(--line); border-radius: 20px;
-    padding: 22px 18px; margin-top: 20px;
-    box-shadow: 0 10px 28px rgba(20,66,52,0.06);
-  }
-  .field { display: grid; gap: 6px; margin-bottom: 13px; }
-  .field label { font-size: 12px; font-weight: 700; color: var(--forest); }
-  .field input, .field select, .field textarea {
-    width: 100%; padding: 12px 14px; border-radius: 12px;
-    border: 1px solid rgba(20,66,52,0.18); background: var(--bg);
-    font: inherit; font-size: 14.5px;
-  }
-  .err { color: #B42318; font-size: 12.5px; min-height: 18px; margin-bottom: 6px; font-weight: 600; }
-
-  footer {
-    background: var(--forest-dark); color: rgba(255,255,255,0.72);
-    padding: 34px 0 26px; text-align: center; font-size: 13px;
-  }
-  footer b { color: #fff; font-size: 18px; display: block; margin-bottom: 4px; }
-
-  /* Mobile Sticky Dock */
-  .dock {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
-    background: rgba(255,255,255,0.96); backdrop-filter: blur(12px);
-    border-top: 1px solid var(--line);
-    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-    display: grid; grid-template-columns: 1fr 1.2fr; gap: 10px;
-  }
-  .dock a { padding: 12px; border-radius: 12px; text-align: center; font-size: 14px; font-weight: 700; }
-  .dock-call { background: var(--forest); color: #fff; }
-  .dock-wa { background: #16A34A; color: #fff; }
-
-  @media (min-width: 760px) {
-    body { padding-bottom: 0; }
-    .dock { display: none; }
-    .hero-img { aspect-ratio: 21 / 9; }
-    .svc-grid { grid-template-columns: repeat(3, 1fr); }
-    .plan-box { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
-    .plan-box img { height: 100%; aspect-ratio: auto; }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 32px; align-items: start; }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ashiyana Homes — 2D Naksha, 3D Elevation &amp; Construction | Supaul, Saharsa, Madhepura</title>
+  <meta name="description" content="Er. Rupesh Kumar (B.Tech Civil Engineering) — 2D House Plan (Naksha), 3D Elevation, Construction, Interior Design & Jameen services in Supaul, Saharsa & Madhepura.">
+  <meta name="theme-color" content="#071712">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top">
-      <div class="logo-dot">AH</div>
-      <div>
-        <b>Ashiyana Homes</b>
-        <span>Design &amp; Construction</span>
-      </div>
+  <!-- Preloader -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-crest">AH</div>
+    <div class="loader-wordmark">Ashiyana Homes</div>
+    <div class="loader-sub hi">सुपौल • सहरसा • मधेपुरा</div>
+    <div class="loader-bar"><i id="loadbar"></i></div>
+  </div>
+
+  <!-- Adaptive Nav -->
+  <header id="brandnav" class="top-nav">
+    <a class="nav-brand" href="#track">
+      <span class="brand-crest">AH</span>
+      <span class="brand-meta">
+        <b>ASHIYANA HOMES</b>
+        <span>Design · Plan · Build</span>
+      </span>
     </a>
-    <a class="nav-btn" href="tel:+919608341991">Call 96083 41991</a>
-  </div>
-</header>
-
-<main id="top">
-  <section class="hero">
-    <div class="hero-img">
-      <img src="assets/hero.jpg" alt="Modern 2-storey luxury Indian bungalow house exterior elevation in daylight">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#engineer">Engineer</a>
+      <a href="#specs">Details</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-tel" href="tel:+919608341991">96083 41991</a>
+      <a class="nav-cta" href="#contact">Free Consult</a>
     </div>
-    <div class="wrap hero-copy">
-      <span class="loc-pill hi">📍 सुपौल • सहरसा • मधेपुरा</span>
-      <h1 class="hi">सुपौल में घर बनवाना है?<br><span>सही प्लान. मजबूत निर्माण.</span></h1>
-      <p class="hero-tag">Design • Plan • Build • Your Dream Home — 2D Naksha, 3D Elevation &amp; Complete Construction by Er. Rupesh Kumar (B.Tech Civil).</p>
-      <div class="hero-actions">
-        <a class="btn btn-wa" href="https://wa.me/919608341991?text=Namaste%20Rupesh%20ji%2C%20mujhe%20ghar%20ke%20Naksha%20%2F%20Construction%20ke%20baare%20me%20baat%20karni%20hai.">WhatsApp पर बात करें</a>
-        <a class="btn btn-amber" href="#services">हमारी सेवाएं देखें</a>
-      </div>
-    </div>
-  </section>
+  </header>
 
-  <div class="wrap cities hi">
-    <div><b>सुपौल</b><span>Supaul (HQ)</span></div>
-    <div><b>सहरसा</b><span>Saharsa</span></div>
-    <div><b>मधेपुरा</b><span>Madhepura</span></div>
-  </div>
+  <!-- Chapter Rail (Desktop) -->
+  <aside id="filmRail" class="film-rail" aria-hidden="true">
+    <span class="rail-num" id="railNum">01</span>
+    <div class="rail-track"><i id="railFill"></i></div>
+    <ol class="rail-dots">
+      <li class="active" data-goto="0.00"></li>
+      <li data-goto="0.20"></li>
+      <li data-goto="0.38"></li>
+      <li data-goto="0.56"></li>
+      <li data-goto="0.74"></li>
+      <li data-goto="0.94"></li>
+    </ol>
+    <span class="rail-total">06</span>
+  </aside>
 
-  <section id="services">
-    <div class="wrap">
-      <p class="kicker">Our Services</p>
-      <h2 class="hi">हमारी प्रमुख सेवाएं</h2>
-      <p class="sub">Ek hi jagah — naksha se lekar complete chabi handover aur zameen assistance tak.</p>
-
-      <div class="svc-grid">
-        <div class="svc">
-          <div class="svc-icon">📐</div>
-          <h3 class="hi">2D House Plan (नक्शा)</h3>
-          <p>Vastu-friendly practical room planning tailored to your exact plot size.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-icon">🏛️</div>
-          <h3>3D Elevation &amp; Design</h3>
-          <p>Modern front elevation visuals so you see your home before building.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-icon">🏗️</div>
-          <h3 class="hi">Construction (भवन निर्माण)</h3>
-          <p>Strong, quality-checked construction with transparent material tracking.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-icon">🛋️</div>
-          <h3>Interior Design</h3>
-          <p>Clean, modern interiors built for everyday family comfort.</p>
-        </div>
-        <div class="svc">
-          <div class="svc-icon">🤝</div>
-          <h3>Home Consultation</h3>
-          <p>Honest budget, structure, and design guidance before you spend.</p>
-        </div>
-        <div class="svc">
-          <span class="badge-new">NEW</span>
-          <div class="svc-icon">📍</div>
-          <h3>Jameen Uplabdh Karane</h3>
-          <p>Plot &amp; land assistance in Supaul, Saharsa &amp; Madhepura.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:6px;">
-    <div class="wrap">
-      <div class="plan-box">
-        <img src="assets/plans.jpg" alt="Architectural 2D floor plan blueprints and 3D elevation tablet on oak desk" loading="lazy">
-        <div class="plan-copy">
-          <p class="kicker">Why Ashiyana Homes</p>
-          <h2 class="hi" style="font-size:26px;">गुणवत्ता और विश्वास के साथ</h2>
-          <p class="sub">Apne sapno ka ghar bina confusion aur bina hidden cost ke banwayein.</p>
-          <div class="pills">
-            <div class="pill">Quality Construction</div>
-            <div class="pill">On-Time Delivery</div>
-            <div class="pill">Transparent Deal</div>
-            <div class="pill">Modern Design</div>
+  <main>
+    <!-- ═══ ACT I · 6-CHAPTER 3D PERSPECTIVE SCROLL FILM ═══ -->
+    <section id="track" aria-label="Ashiyana Homes architectural tour">
+      <div id="stage">
+        <div class="camera-rig">
+          <div class="film-layer" data-layer="0" data-start="-0.10" data-end="0.22">
+            <img src="assets/hero.jpg" alt="Modern 2-storey luxury Indian bungalow exterior in golden daylight" fetchpriority="high" decoding="sync">
+            <div class="scrim scrim-hero"></div>
+          </div>
+          <div class="film-layer" data-layer="1" data-start="0.14" data-end="0.41">
+            <img src="assets/plans.jpg" alt="Architectural 2D house plan blueprint and 3D elevation tablet" decoding="async">
+            <div class="scrim scrim-left"></div>
+          </div>
+          <div class="film-layer" data-layer="2" data-start="0.33" data-end="0.59">
+            <img src="assets/elevation.jpg" alt="Dramatic twilight 3D villa elevation glowing warmly" decoding="async">
+            <div class="scrim scrim-right"></div>
+          </div>
+          <div class="film-layer" data-layer="3" data-start="0.51" data-end="0.77">
+            <img src="assets/construction.jpg" alt="Precision modern reinforced concrete residential construction" decoding="async">
+            <div class="scrim scrim-left"></div>
+          </div>
+          <div class="film-layer" data-layer="4" data-start="0.69" data-end="0.92">
+            <img src="assets/interior.jpg" alt="Warm contemporary Indian family living room interior" decoding="async">
+            <div class="scrim scrim-right"></div>
+          </div>
+          <div class="film-layer" data-layer="5" data-start="0.83" data-end="1.20">
+            <img src="assets/plot.jpg" alt="Aerial golden hour green residential plot ready for home construction" decoding="async">
+            <div class="scrim scrim-end"></div>
           </div>
         </div>
+
+        <canvas id="dustCanvas" aria-hidden="true"></canvas>
+        <div class="stage-vignette" aria-hidden="true"></div>
+        <div class="film-exit-fade" aria-hidden="true"></div>
+        <div class="mobile-progress" aria-hidden="true"><i id="mobileBar"></i></div>
+
+        <!-- Chapter 0 · Hero -->
+        <div class="caption cap-center" data-in="-0.08" data-hold="0.03" data-out="0.16">
+          <p class="cap-eyebrow hi">सुपौल · सहरसा · मधेपुरा</p>
+          <h1>ASHIYANA<br><em class="hi">सही प्लान. मजबूत निर्माण.</em></h1>
+          <p class="cap-tagline">Design · Plan · Build · Your Dream Home — Civil engineering precision led by Er. Rupesh Kumar (B.Tech Civil).</p>
+          <div class="hero-chips">
+            <span>2D Naksha</span>
+            <span>3D Elevation</span>
+            <span>Turnkey Construction</span>
+          </div>
+        </div>
+
+        <!-- Chapter 1 · 2D Plan -->
+        <div class="caption cap-left" data-in="0.18" data-hold="0.26" data-out="0.35">
+          <p class="cap-eyebrow">01 · 2D House Plan (नक्शा)</p>
+          <h2>Clarity before<br><em>first brick.</em></h2>
+          <p class="cap-copy">Practical, airy, Vastu-aligned floor plans tailored to your exact plot dimensions and family needs.</p>
+        </div>
+
+        <!-- Chapter 2 · 3D Elevation -->
+        <div class="caption cap-right" data-in="0.37" data-hold="0.45" data-out="0.53">
+          <p class="cap-eyebrow">02 · 3D Elevation &amp; Design</p>
+          <h2>See your dream home<br><em>before building.</em></h2>
+          <p class="cap-copy">Photorealistic exterior elevations that bring light, proportion, and modern pride to your plot.</p>
+        </div>
+
+        <!-- Chapter 3 · Construction -->
+        <div class="caption cap-left" data-in="0.55" data-hold="0.63" data-out="0.71">
+          <p class="cap-eyebrow">03 · Construction (भवन निर्माण)</p>
+          <h2>Strong structure.<br><em>Transparent deal.</em></h2>
+          <p class="cap-copy">Supervised by a qualified Civil Engineer — quality materials, on-time delivery, zero hidden surprises.</p>
+        </div>
+
+        <!-- Chapter 4 · Interior Design -->
+        <div class="caption cap-right" data-in="0.73" data-hold="0.80" data-out="0.86">
+          <p class="cap-eyebrow">04 · Interior Design</p>
+          <h2>Spaces crafted for<br><em>family life.</em></h2>
+          <p class="cap-copy">Warm lighting, rich wood textures, and comfortable layouts designed for decades of memories.</p>
+        </div>
+
+        <!-- Chapter 5 · Land + Finale -->
+        <div class="caption cap-center" data-in="0.87" data-hold="0.95" data-out="1.15">
+          <p class="cap-eyebrow">05 · New · Jameen Uplabdh Karane</p>
+          <h2 class="hi">अपने सपनों का घर,<br><em>अब और भी बेहतर।</em></h2>
+          <p class="cap-copy">Explore all 6 services below or book a direct consultation with Er. Rupesh Kumar on WhatsApp.</p>
+          <div class="finale-actions">
+            <a href="#services" class="btn-amber">Explore 6 Services</a>
+            <a href="tel:+919608341991" class="btn-glass">Call 96083 41991</a>
+          </div>
+        </div>
+
+        <div id="scroll-cue" aria-hidden="true"><span>Scroll</span><i class="cue-line"></i></div>
+      </div>
+    </section>
+
+    <!-- ═══ ACT II · BRAND HOMEPAGE ═══ -->
+
+    <section class="bp bp-manifesto">
+      <div class="wrap" data-reveal>
+        <p class="kicker hi">गुणवत्ता और विश्वास के साथ</p>
+        <h2 class="manifesto hi">घर का नक्शा किससे?<br><em>यही है हमारी पहचान।</em></h2>
+        <p class="manifesto-sub">From finding the right plot in Supaul, Saharsa &amp; Madhepura to handing over the finished home — one accountable engineering team.</p>
+      </div>
+    </section>
+
+    <!-- Interactive 3D-Tilt 6-Service Explorer -->
+    <section class="bp" id="services">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Our Services · 6 Solutions</p>
+          <h2>Complete Home <em>Craft.</em></h2>
+          <p class="lead">Tap any service to view details or start a free consultation straight on WhatsApp.</p>
+        </div>
+        <div class="svc-grid" id="svcGrid"></div>
+      </div>
+    </section>
+
+    <!-- Engineer Profile Split -->
+    <section class="bp bp-elevated" id="engineer">
+      <div class="wrap split">
+        <figure class="split-img" data-reveal>
+          <img src="assets/plans.jpg" alt="Architectural blueprints and 3D elevation tablet" loading="lazy">
+        </figure>
+        <div class="split-copy" data-reveal>
+          <p class="kicker">Project Lead · Civil Engineer</p>
+          <h2>Er. Rupesh Kumar<br><em>B.Tech (Civil).</em></h2>
+          <p class="lead">Every plan and construction site is guided with real civil engineering discipline — strong foundations, proper room ventilation, honest material estimates, and timely completion.</p>
+          <ul class="feat-list">
+            <li><span>01</span> <strong>Office:</strong> 100 meter East of Shree Anant Prerna Hospital, Supaul</li>
+            <li><span>02</span> <strong>Cities:</strong> Supaul · Saharsa · Madhepura</li>
+            <li><span>03</span> <strong>Promise:</strong> Transparent deal &amp; quality-checked work</li>
+          </ul>
+          <a class="btn-amber" style="margin-top:26px;" href="https://wa.me/919608341991?text=Namaste%20Er.%20Rupesh%20Kumar%20ji%2C%20I%20want%20to%20discuss%20my%20home%20plan%20%2F%20construction.">WhatsApp Er. Rupesh Kumar →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="bp bp-stats-band">
+      <div class="wrap stats-grid">
+        <div class="stat" data-reveal><div class="stat-val" data-count="6">6</div><div class="stat-lbl">Complete Services</div></div>
+        <div class="stat" data-reveal><div class="stat-val" data-count="3">3</div><div class="stat-lbl">Bihar Districts</div></div>
+        <div class="stat" data-reveal><div class="stat-val">B.Tech</div><div class="stat-lbl">Civil Engineering Lead</div></div>
+        <div class="stat" data-reveal><div class="stat-val">100%</div><div class="stat-lbl">Transparent Deal</div></div>
+      </div>
+    </section>
+
+    <!-- Details Table -->
+    <section class="bp" id="specs">
+      <div class="wrap specs-wrap">
+        <div class="section-head center" data-reveal>
+          <p class="kicker">Practice Profile</p>
+          <h2>Project <em>Details.</em></h2>
+        </div>
+        <table class="spec-table" data-reveal>
+          <tbody>
+            <tr><td>Firm Name</td><td>Ashiyana Homes — Design and Construction</td></tr>
+            <tr><td>Founder / Lead</td><td>Er. Rupesh Kumar · B.Tech (Civil Engineering)</td></tr>
+            <tr><td>Service Areas</td><td>Supaul · Saharsa · Madhepura, Bihar</td></tr>
+            <tr><td>Office Address</td><td>100 meter East of Shree Anant Prerna Hospital, Supaul</td></tr>
+            <tr><td>Core Services</td><td>2D House Plan · 3D Elevation · Construction · Interior · Consultation · Jameen Uplabdh Karane</td></tr>
+            <tr><td>Commitments</td><td>Quality Construction · On-Time Delivery · Transparent Deal · Modern Design</td></tr>
+            <tr><td>Direct Call / WhatsApp</td><td><a href="tel:+919608341991">+91 96083 41991</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="bp bp-elevated" id="gallery">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Vision Showcase</p>
+          <h2>Built for <em>generations.</em></h2>
+        </div>
+        <div class="gallery">
+          <button class="g-item g1" type="button" data-full="assets/elevation.jpg" data-cap="Twilight 3D Contemporary Villa Elevation" data-reveal>
+            <img src="assets/elevation.jpg" alt="Twilight villa elevation" loading="lazy"><span>3D Elevation</span>
+          </button>
+          <button class="g-item g2" type="button" data-full="assets/construction.jpg" data-cap="Strong Reinforced Concrete Structure" data-reveal>
+            <img src="assets/construction.jpg" alt="RCC construction structure" loading="lazy"><span>Construction</span>
+          </button>
+          <button class="g-item g3" type="button" data-full="assets/interior.jpg" data-cap="Warm Contemporary Family Living Room" data-reveal>
+            <img src="assets/interior.jpg" alt="Family living room interior" loading="lazy"><span>Interior Design</span>
+          </button>
+          <button class="g-item g4" type="button" data-full="assets/plot.jpg" data-cap="Residential Plots — Supaul, Saharsa & Madhepura" data-reveal>
+            <img src="assets/plot.jpg" alt="Residential green land plot" loading="lazy"><span>Jameen &amp; Plots</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation Form -->
+    <section class="bp" id="contact">
+      <div class="wrap visit-grid">
+        <div data-reveal>
+          <p class="kicker hi">आज ही संपर्क करें</p>
+          <h2>Start your dream<br><em>home plan.</em></h2>
+          <p class="lead">Apna shehar, plot size aur service choose karein — details seedha Er. Rupesh Kumar ke WhatsApp par pahunch jayengi.</p>
+          <div class="direct-box">
+            <span>Call / WhatsApp Direct</span>
+            <a href="tel:+919608341991">+91 96083 41991</a>
+            <p>100 meter East of Shree Anant Prerna Hospital, Supaul</p>
+          </div>
+        </div>
+
+        <form id="consultForm" class="quote-form" data-reveal novalidate>
+          <h3>Free Consultation Brief</h3>
+          <div class="field">
+            <label for="aName">Aapka Naam</label>
+            <input id="aName" type="text" placeholder="e.g., Vikas Kumar" required>
+          </div>
+          <div class="field-2">
+            <div class="field">
+              <label for="aCity">Shehar (City)</label>
+              <select id="aCity">
+                <option>Supaul</option>
+                <option>Saharsa</option>
+                <option>Madhepura</option>
+                <option>Other Nearby Area</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="aSvc">Service</label>
+              <select id="aSvc">
+                <option>2D House Plan (Naksha)</option>
+                <option>3D Elevation &amp; Design</option>
+                <option>Full Construction</option>
+                <option>Interior Design</option>
+                <option>Home Consultation</option>
+                <option>Jameen / Plot Assistance</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="aSize">Plot Size / Budget (optional)</label>
+            <input id="aSize" type="text" placeholder="e.g., 30 x 45 ft, G+1 home">
+          </div>
+          <p class="form-msg" id="aMsg" role="status"></p>
+          <button type="submit" class="btn-amber btn-full">WhatsApp पर Estimate भेजें →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="f-brand">
+        <span class="f-word">ASHIYANA HOMES</span>
+        <span class="f-sub">Design · Plan · Build</span>
+        <p>Building your dreams with quality across Supaul, Saharsa &amp; Madhepura — led by Er. Rupesh Kumar (B.Tech Civil Engineering).</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#services">2D House Plan</a>
+        <a href="#services">3D Elevation</a>
+        <a href="#services">Construction</a>
+        <a href="#services">Interior &amp; Jameen</a>
+      </div>
+      <div>
+        <h4>Cities</h4>
+        <a href="#contact">Supaul (HQ)</a>
+        <a href="#contact">Saharsa</a>
+        <a href="#contact">Madhepura</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="tel:+919608341991">+91 96083 41991</a>
+        <a href="https://wa.me/919608341991" target="_blank" rel="noopener">WhatsApp Desk</a>
+        <a href="#engineer">Er. Rupesh Kumar</a>
       </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap contact-grid">
-      <div class="eng-card">
-        <p class="kicker" style="color:#FFB17A;">Project Lead</p>
-        <h3>Er. Rupesh Kumar</h3>
-        <p class="deg">B.Tech (Civil Engineering)</p>
-        <p class="addr">
-          📍 100 meter East of Shree Anant Prerna Hospital, Supaul, Bihar<br><br>
-          📞 <a href="tel:+919608341991" style="font-weight:700;font-size:19px;">+91 96083 41991</a>
-        </p>
-        <a class="btn btn-wa" style="margin-top:18px;" href="https://wa.me/919608341991?text=Namaste%20Er.%20Rupesh%20Kumar%20ji%2C%20I%20want%20to%20book%20a%20consultation.">Direct WhatsApp Chat</a>
-      </div>
-
-      <form class="form-card" id="aForm" novalidate>
-        <h3 style="font-size:22px;color:var(--forest);margin-bottom:4px;">Free Consultation Request</h3>
-        <p class="sub" style="margin-top:0;margin-bottom:16px;">Apna plot size aur need bharein — seedha WhatsApp pe detail jayegi.</p>
-
-        <div class="field">
-          <label for="aName">Aapka Naam</label>
-          <input id="aName" type="text" placeholder="e.g., Vikas Kumar" required>
-        </div>
-        <div class="field">
-          <label for="aCity">Shehar (City)</label>
-          <select id="aCity">
-            <option>Supaul</option>
-            <option>Saharsa</option>
-            <option>Madhepura</option>
-            <option>Other Nearby Area</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="aSvc">Service Chahiye</label>
-          <select id="aSvc">
-            <option>2D House Plan (Naksha)</option>
-            <option>3D Elevation &amp; Design</option>
-            <option>Full Construction</option>
-            <option>Interior Design</option>
-            <option>Jameen / Plot Guidance</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="aSize">Plot Size (optional)</label>
-          <input id="aSize" type="text" placeholder="e.g., 30 x 45 ft">
-        </div>
-        <p class="err" id="aErr"></p>
-        <button type="submit" class="btn btn-forest">WhatsApp पर Estimate भेजें →</button>
-      </form>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Ashiyana Homes Design and Construction. All rights reserved.</span>
+      <span>Concept preview by PrimeCraft Studio · Representative visuals until final project photos.</span>
     </div>
-  </section>
-</main>
+  </footer>
 
-<footer>
-  <div class="wrap">
-    <b>Ashiyana Homes</b>
-    <p>Design • Plan • Build • Your Dream Home</p>
-    <p class="hi" style="margin-top:4px;color:#FFB17A;">सुपौल | सहरसा | मधेपुरा</p>
-    <p style="margin-top:14px;opacity:0.55;font-size:11.5px;">Sample preview prepared by PrimeCraft Studio · Final site uses real completed project photos.</p>
+  <div class="mobile-dock" id="mobileDock">
+    <a href="tel:+919608341991" class="md-call">Call Now</a>
+    <a href="https://wa.me/919608341991?text=Namaste%20Rupesh%20ji%2C%20mujhe%20ghar%20ke%20Naksha%20%2F%20Construction%20ke%20baare%20me%20baat%20karni%20hai." class="md-wa" target="_blank" rel="noopener">WhatsApp</a>
   </div>
-</footer>
 
-<div class="dock">
-  <a class="dock-call" href="tel:+919608341991">Call Now</a>
-  <a class="dock-wa" href="https://wa.me/919608341991?text=Namaste%20Rupesh%20ji%2C%20mujhe%20ghar%20ke%20Naksha%20%2F%20Construction%20ke%20baare%20me%20puchna%20hai.">WhatsApp</a>
-</div>
+  <!-- Detail Modal -->
+  <div id="svcModal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-media"><img id="mImg" src="" alt=""></div>
+      <div class="modal-body">
+        <span class="m-kicker" id="mKicker"></span>
+        <h3 id="mTitle"></h3>
+        <p class="m-desc" id="mDesc"></p>
+        <div class="m-actions">
+          <a id="mWa" href="#" target="_blank" rel="noopener" class="btn-amber">Consult on WhatsApp</a>
+          <a href="tel:+919608341991" class="btn-glass">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
-<script>
-  document.getElementById('aForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const name = document.getElementById('aName').value.trim();
-    const city = document.getElementById('aCity').value;
-    const svc = document.getElementById('aSvc').value;
-    const size = document.getElementById('aSize').value.trim();
-    const err = document.getElementById('aErr');
-    if (name.length < 2) { err.textContent = 'Kripya apna naam likhein.'; return; }
-    err.textContent = '';
-    const text = `Namaste Er. Rupesh Kumar ji (Ashiyana Homes),\nNaam: ${name}\nShehar: ${city}\nService: ${svc}${size ? `\nPlot Size: ${size}` : ''}\nPlease call/reply with details.`;
-    window.open(`https://wa.me/919608341991?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-  });
-</script>
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+  <script src="main.js"></script>
 </body>
 </html>
